@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:padding="24dp">
+
+    <!-- Top Section with Icon and Welcome Text -->
+    <ImageView
+        android:id="@+id/iconProfile"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="48dp"
+        android:contentDescription="Profile Icon"
+        android:src="@drawable/ic_launcher_foreground"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvWelcome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Welcome"
+        android:textColor="@color/black"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/iconProfile" />
+
+    <TextView
+        android:id="@+id/tvSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Choose an option below"
+        android:textColor="@color/black"
+        android:textSize="14sp"
+        android:alpha="0.6"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvWelcome" />
+
+    <!-- Buttons Container -->
+    <LinearLayout
+        android:id="@+id/buttonsContainer"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="48dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvSubtitle"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_bias="0.3">
+
+        <!-- About Me Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAboutMe"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:text="About Me"
+            android:textSize="16sp"
+            android:textAllCaps="false"
+            app:icon="@android:drawable/ic_menu_info_details"
+            app:iconGravity="start"
+            app:iconPadding="12dp"
+            app:cornerRadius="12dp"
+            android:layout_marginBottom="12dp"
+            app:backgroundTint="@color/black"
+            app:iconTint="@color/white"
+            android:textColor="@color/white"/>
+
+        <!-- My Schedule Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnMySchedule"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:text="My Schedule"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textAllCaps="false"
+            app:icon="@android:drawable/ic_menu_my_calendar"
+            app:iconGravity="start"
+            app:iconPadding="12dp"
+            app:cornerRadius="12dp"
+            android:layout_marginBottom="12dp"
+            app:iconTint="@color/white"
+            app:backgroundTint="@color/black" />
+
+        <!-- My Contacts Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnMyContacts"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:text="My Contacts"
+            android:textSize="16sp"
+            android:textColor="@color/white"
+            android:textAllCaps="false"
+            app:icon="@android:drawable/ic_menu_call"
+            app:iconGravity="start"
+            app:iconPadding="12dp"
+            app:cornerRadius="12dp"
+            android:layout_marginBottom="12dp"
+            app:iconTint="@color/white"
+            app:backgroundTint="@color/black" />
+
+        <!-- In Case of Emergency Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnEmergency"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:text="In Case of Emergency"
+            android:textSize="16sp"
+            android:textAllCaps="false"
+            app:icon="@android:drawable/ic_dialog_alert"
+            app:iconGravity="start"
+            app:iconPadding="12dp"
+            app:cornerRadius="12dp"
+            android:textColor="@color/white"
+            app:iconTint="@color/white"
+            app:backgroundTint="#D32F2F" />
+
+    </LinearLayout>
+
+    <!-- Footer Text -->
+    <TextView
+        android:id="@+id/tvFooter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:text="Stay connected, stay safe"
+        android:textColor="@color/black"
+        android:textSize="12sp"
+        android:alpha="0.5"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
